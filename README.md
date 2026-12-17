@@ -6,14 +6,39 @@ Ročníkový projekt
 Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověřit vliv na provozní teploty a zdokumentovat celý postup včetně problémů a vylepšení.
 
 ## 2. Současný stav (před zásahem)
-- **Hardware:** [CPU, chladič, GPU, skříň, zdroj, pasta]
-- **Výchozí měření:** [teploty idle / zátěž, poznámky k prachu a hlučnosti]
+- **Hardware:** CPU: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz, chladič, GPU: NVIDIA GeForce GTX1660 Super , skříň: Acer Aspire TC-1660 , zdroj, pasta: ARCTIC MX-4 THERMAL COMPOUND
+- **Výchozí měření:** Teplota vklidu je 50°C, Pro vytvoření zátěže jsem použil aplikaci Cinebench (dostupná na microsoft store)
 - **Fotodokumentace / schémata:** [odkazy na obrázky a schéma airflow/zapojení]
 
-## 3. Průběh prací a řešení problémů
-- Postup krok za krokem + co bylo mou prací.
-- Rozdíly oproti původnímu plánu, problémy a jak jsem je vyřešil.
-- Co jsem vylepšil / plánuji vylepšit.
+## 3. Průběh prací a řešení problémů a vize do budoucna
+- Mám po ruce: kompresor, šroubovák, novou pastu a papírový kapesník nebo utěrku, která nepouští vlákna.
+
+**Příprava**
+Nechám PC 5-10 minut běžet, aby pasta změkla.
+Vypnu ho i zdroj, vytáhnu všechny kabely a podržím 5 sekund tlačítko zapnutí.
+Sundám bočnici a dotknu se kovu skříně, abych ze sebe vybil statickou elektřinu.
+
+**Čištění prachu**
+PC budu čistit na balkoně a foukám krátkými dávkami ze vzdálenosti aspoň 15-20 cm.
+Ventilátory si přidržím prstem, aby se neroztočily.
+Postupně profouknu filtry, ventilátory, chladič procesoru, grafiku, desku a zdroj (jen přes mřížky, neotvírám ho).
+
+**Výměna pasty**
+Odpojím kabel ventilátoru chladiče.
+Odmontuji šrouby (ideálně do kříže) a sundám chladič
+Chladičem jemně zakroutím a zvednu ho. Netahám silou.
+Setřu starou pastu z procesoru i ze spodku chladiče. Procesor nevytahuji a páčku patice neotvírám.
+Doprostřed procesoru dám kapku pasty velikosti hrášku a neroztírám ji.
+Nasadím chladič zpět položím ho rovně a utahuji šrouby postupně do kříže.
+Zapojím ventilátor zpět do konektoru CPU_FAN.
+
+**Kontrola**
+Zapojím a zapnu PC, zkontroluji, že se točí ventilátory, a v BIOSu se podívám na teplotu. V klidu bývá zhruba 30-50 °C. Kdyby rychle rostla k 80-90 °C, PC vypnu a zkontroluji usazení chladiče.
+
+
+Žádný problém při práci nenastal a práce mi trvala zhruba 30 minut.
+
+Do budoucna plánuji upgrade jak CPU tak GPU počítač už mám 4 roky a myslím si že už je na čase jít o level výš
 
 ## 4. Výsledky a porovnání (před vs. po)
 | Stav | Teplota CPU (klid) | Teplota CPU (zátěž) | Poznámka |
@@ -22,10 +47,20 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 | Po údržbě | ... °C | ... °C | ... |
 
 ## 5. Poděkování
-[Uveď každého, kdo ti pomohl – např. zapůjčení kompresoru, konzultace; pokud nikdo, napiš, že vše proběhlo svépomocí.]
+Chtěl bych poděkovat především Filipovi Felklovi za vypůjčení pasty. Dále bych chtěl poděkovat panu Vinterovi za to že mě konečně donutil si PC vyčistit.
 
 ## 6. Citace použitých zdrojů
-[Konkrétní zdroje, návody, datasheety, weby.]
+ANTHROPIC. Claude [online]. [verze 3.5 Sonnet / aktuálně použitá verze]. 2024–2026 [cit. 2026-12-17]. Dostupné z: https://claude.ai/
+
+ARCTIC. MX-4: Premium Performance Thermal Paste [online]. © 2026 [cit. 2026-12-17]. Dostupné z: https://www.arctic.de/en/MX-4/ACTCP00002B
+
+GOOGLE. Gemini [online]. [4 Hydrogen]. 2024–2026 [cit. 2026-12-17]. Dostupné z: https://gemini.google.com/
+
+INTEL CORPORATION. Intel® Core™ i5-11400F Processor (12M Cache, up to 4.40 GHz) - Product Specifications [online]. © 2021–2026 [cit. 2026-12-17]. Dostupné z: https://ark.intel.com/content/www/us/en/ark/products/212271/intel-core-i511400f-processor-12m-cache-up-to-4-40-ghz.html
+
+MAXON COMPUTER. Cinebench [software]. Verze [doplň verzi, např. 2024 nebo R23]. [cit. 2026-12-17]. Dostupné z: https://www.maxon.net/en/cinebench
+
+REALIX. HWiNFO [software]. Verze [doplň verzi, např. 8.0]. [cit. 2026-12-17]. Dostupné z: https://www.hwinfo.com/
 
 ## 7. Doporučená literatura
 [Další zdroje pro hlubší studium tématu.]
