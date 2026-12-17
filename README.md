@@ -63,7 +63,7 @@ Do budoucna plánuji upgrade jak CPU tak GPU, počítač už mám 4 roky a mysl�
 | Po údržbě |40 °C | 75 °C | Počítač již není tak hlučný a teplota CPU se hlavně při klidovém stavu zlepšila |
 
 ## 5. Poděkování
-Chtěl bych poděkovat především Filipovi Felklovi za vypůjčení pasty. Dále bych chtěl poděkovat panu Vinterovi za to že mě konečně donutil si PC vyčistit.
+Chtěl bych poděkovat především Filipovi Felklovi za vypůjčení pasty. Dále bych chtěl poděkovat panu Vinterovi, za to že mě konečně donutil si PC vyčistit.
 
 ## 6. Citace použitých zdrojů
 ANTHROPIC. Claude [online]. [verze 5.5 Sonnet]. 2024–2026 [cit. 2026-12-17]. Dostupné z: https://claude.ai/
