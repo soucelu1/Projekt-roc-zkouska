@@ -60,7 +60,7 @@ Do budoucna plánuji upgrade jak CPU tak GPU počítač už mám 4 roky a myslí
 | Stav | Teplota CPU (klid) | Teplota CPU (zátěž) | Poznámka |
 | :--- | :---: | :---: | :--- |
 | Před údržbou | 50 °C | 78 °C | Počítač je hodně hlučný ale na to že jsem ho asi půl roku nečistil si myslím že to je dobrý výsledek |
-| Po údržbě | ... °C | ... °C | ... |
+| Po údržbě |40 °C | 75 °C | Počítač již není tak hlučný a teplota CPU se hlavně při klidovém stavu zlepšila |
 
 ## 5. Poděkování
 Chtěl bych poděkovat především Filipovi Felklovi za vypůjčení pasty. Dále bych chtěl poděkovat panu Vinterovi za to že mě konečně donutil si PC vyčistit.
