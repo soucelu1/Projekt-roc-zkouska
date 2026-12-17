@@ -8,7 +8,7 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 ## 2. Současný stav (před zásahem)
 - **Hardware:** CPU: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz, chladič, GPU: NVIDIA GeForce GTX1660 Super , skříň: Acer Aspire TC-1660 , zdroj, pasta: ARCTIC MX-4 THERMAL COMPOUND
 - **Výchozí měření:** Teplota vklidu je 50°C, Pro vytvoření zátěže jsem použil aplikaci Cinebench (dostupná na microsoft store)
-- **Fotodokumentace / schémata:** [odkazy na obrázky a schéma airflow/zapojení]
+- **Fotodokumentace / schémata:** https://youtu.be/OMWh-q85M24
 
 ## 3. Průběh prací a řešení problémů a vize do budoucna
 - Mám po ruce: kompresor, šroubovák, novou pastu a papírový kapesník nebo utěrku, která nepouští vlákna.
