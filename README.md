@@ -15,39 +15,42 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 
 **Příprava**
 
-Nechám PC 5-10 minut běžet, aby pasta změkla.
+1. Nechám PC 5-10 minut běžet, aby pasta změkla.
 
-Vypnu ho i zdroj, vytáhnu všechny kabely a podržím 5 sekund tlačítko zapnutí.
+2. Vypnu ho i zdroj, vytáhnu všechny kabely a podržím 5 sekund tlačítko zapnutí.
 
-Sundám bočnici a dotknu se kovu skříně, abych ze sebe vybil statickou elektřinu.
+3. Sundám bočnici a dotknu se kovu skříně, abych ze sebe vybil statickou elektřinu.
 
 **Čištění prachu**
 
-PC budu čistit na balkoně a foukám krátkými dávkami ze vzdálenosti aspoň 15-20 cm.
+1. PC budu čistit na balkoně a foukám krátkými dávkami ze vzdálenosti aspoň 15-20 cm.
 
-Ventilátory si přidržím prstem, aby se neroztočily.
+2. Ventilátory si přidržím prstem, aby se neroztočily.
 
-Postupně profouknu filtry, ventilátory, chladič procesoru, grafiku, desku a zdroj (jen přes mřížky, neotvírám ho).
+3. Postupně profouknu filtry, ventilátory, chladič procesoru, grafiku, desku a zdroj (jen přes mřížky, neotvírám ho).
 
 **Výměna pasty**
 
-Odpojím kabel ventilátoru chladiče.
-Odmontuji šrouby (ideálně do kříže) a sundám chladič.
+1. Odpojím kabel ventilátoru chladiče.
+   
+2. Odmontuji šrouby (ideálně do kříže) a sundám chladič.
 
-Chladičem jemně zakroutím a zvednu ho. Netahám silou.
+3. Chladičem jemně zakroutím a zvednu ho. Netahám silou.
 
-Setřu starou pastu z procesoru i ze spodku chladiče. Procesor nevytahuji a páčku patice neotvírám.
+4. Setřu starou pastu z procesoru i ze spodku chladiče. Procesor nevytahuji a páčku patice neotvírám.
 
-Doprostřed procesoru dám kapku pasty velikosti hrášku a neroztírám ji.
+5. Doprostřed procesoru dám kapku pasty velikosti hrášku a neroztírám ji.
 
-Nasadím chladič zpět položím ho rovně a utahuji šrouby postupně do kříže.
+6. Nasadím chladič zpět položím ho rovně a utahuji šrouby postupně do kříže.
 
-Zapojím ventilátor zpět do konektoru CPU_FAN.
+7. Zapojím ventilátor zpět do konektoru CPU_FAN.
 
 **Kontrola**
 
-Zapojím a zapnu PC, zkontroluji, že se točí ventilátory, a v BIOSu se podívám na teplotu. V klidu bývá zhruba 30-50 °C. Kdyby rychle rostla k 80-90 °C, PC vypnu a zkontroluji usazení chladiče.
-
+1. Zapojím a zapnu PC, zkontroluji, že se točí ventilátory, a v BIOSu se podívám na teplotu. V klidu bývá zhruba 30-50 °C.
+  
+2. Kdyby rychle rostla k 80-90 °C, PC vypnu a zkontroluji usazení chladiče.
+   
 
 Žádný problém při práci nenastal a práce mi trvala zhruba 30 minut.
 
