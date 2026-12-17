@@ -6,7 +6,7 @@
 Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověřit vliv na provozní teploty a zdokumentovat celý postup včetně problémů a vylepšení.
 
 ## 2. Současný stav (před zásahem)
-- **Hardware:** CPU: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz, chladič, GPU: NVIDIA GeForce GTX1660 Super , skříň: Acer Aspire TC-1660 , zdroj, pasta: ARCTIC MX-4 THERMAL COMPOUND
+- **Hardware:** CPU: 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz, chladič, GPU: NVIDIA GeForce GTX1660 Super , skříň: Acer Aspire TC-1660 , zdroj: LITEON PA-4501-1AC (500W), pasta: ARCTIC MX-4 THERMAL COMPOUND
 - **Výchozí měření:** Teplota vklidu je 50°C, Pro vytvoření zátěže jsem použil aplikaci Cinebench (dostupná na microsoft store)
 - **Fotodokumentace / schémata:** https://youtu.be/OMWh-q85M24
 
