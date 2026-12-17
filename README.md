@@ -45,6 +45,7 @@ Nasadím chladič zpět položím ho rovně a utahuji šrouby postupně do kří
 Zapojím ventilátor zpět do konektoru CPU_FAN.
 
 **Kontrola**
+
 Zapojím a zapnu PC, zkontroluji, že se točí ventilátory, a v BIOSu se podívám na teplotu. V klidu bývá zhruba 30-50 °C. Kdyby rychle rostla k 80-90 °C, PC vypnu a zkontroluji usazení chladiče.
 
 
