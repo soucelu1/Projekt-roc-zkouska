@@ -16,23 +16,32 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 **Příprava**
 
 Nechám PC 5-10 minut běžet, aby pasta změkla.
+
 Vypnu ho i zdroj, vytáhnu všechny kabely a podržím 5 sekund tlačítko zapnutí.
+
 Sundám bočnici a dotknu se kovu skříně, abych ze sebe vybil statickou elektřinu.
 
 **Čištění prachu**
 
 PC budu čistit na balkoně a foukám krátkými dávkami ze vzdálenosti aspoň 15-20 cm.
+
 Ventilátory si přidržím prstem, aby se neroztočily.
+
 Postupně profouknu filtry, ventilátory, chladič procesoru, grafiku, desku a zdroj (jen přes mřížky, neotvírám ho).
 
 **Výměna pasty**
 
 Odpojím kabel ventilátoru chladiče.
-Odmontuji šrouby (ideálně do kříže) a sundám chladič
+Odmontuji šrouby (ideálně do kříže) a sundám chladič.
+
 Chladičem jemně zakroutím a zvednu ho. Netahám silou.
+
 Setřu starou pastu z procesoru i ze spodku chladiče. Procesor nevytahuji a páčku patice neotvírám.
+
 Doprostřed procesoru dám kapku pasty velikosti hrášku a neroztírám ji.
+
 Nasadím chladič zpět položím ho rovně a utahuji šrouby postupně do kříže.
+
 Zapojím ventilátor zpět do konektoru CPU_FAN.
 
 **Kontrola**
