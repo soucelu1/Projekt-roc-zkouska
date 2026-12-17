@@ -1,5 +1,5 @@
-# Projekt-roc-zkouska
-Ročníkový projekt
+# Ročníkový projekt
+
 # Údržba PC: Vyčištění kompresorem a přepastování CPU
 
 ## 1. Cíl projektu
