@@ -63,4 +63,7 @@ MAXON COMPUTER. Cinebench [software]. Verze [2026]. [cit. 2026-12-17]. Dostupné
 REALIX. HWiNFO [software]. Verze [doplň verzi, např. 8.0]. [cit. 2026-12-17]. Dostupné z: https://www.hwinfo.com/
 
 ## 7. Doporučená literatura
-[Další zdroje pro hlubší studium tématu.]
+INTEL CORPORATION. How to Apply Thermal Paste and How It Works. Dostupné z: https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html
+TOM'S HARDWARE. How to Apply Thermal Paste to Your CPU. Dostupné z: https://www.tomshardware.com/uk/how-to/apply-thermal-paste-to-your-cpu
+HORÁK, Jaroslav. Hardware: učebnice pro pokročilé. 4., aktualiz. vyd. Brno: Computer Press, 2007. 360 s. ISBN 978-80-251-1741-5.
+
