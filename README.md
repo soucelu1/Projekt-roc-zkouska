@@ -18,7 +18,7 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 ## 4. Výsledky a porovnání (před vs. po)
 | Stav | Teplota CPU (klid) | Teplota CPU (zátěž) | Poznámka |
 | :--- | :---: | :---: | :--- |
-| Před údržbou | ... °C | ... °C | ... |
+| Před údržbou | 50 °C | ... °C | ... |
 | Po údržbě | ... °C | ... °C | ... |
 
 ## 5. Poděkování
