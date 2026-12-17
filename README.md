@@ -54,7 +54,7 @@ Vyčistit stolní PC od prachu, vyměnit teplovodivou pastu na procesoru, ověř
 
 Žádný problém při práci nenastal a práce mi trvala zhruba 30 minut.
 
-Do budoucna plánuji upgrade jak CPU tak GPU počítač už mám 4 roky a myslím si že už je na čase jít o level výš
+Do budoucna plánuji upgrade jak CPU tak GPU, počítač už mám 4 roky a myslím si, že už je na čase jít o level výš
 
 ## 4. Výsledky a porovnání (před vs. po)
 | Stav | Teplota CPU (klid) | Teplota CPU (zátěž) | Poznámka |
