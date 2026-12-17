@@ -50,7 +50,7 @@ Do budoucna plánuji upgrade jak CPU tak GPU počítač už mám 4 roky a myslí
 Chtěl bych poděkovat především Filipovi Felklovi za vypůjčení pasty. Dále bych chtěl poděkovat panu Vinterovi za to že mě konečně donutil si PC vyčistit.
 
 ## 6. Citace použitých zdrojů
-ANTHROPIC. Claude [online]. [verze 3.5 Sonnet / aktuálně použitá verze]. 2024–2026 [cit. 2026-12-17]. Dostupné z: https://claude.ai/
+ANTHROPIC. Claude [online]. [verze 5.5 Sonnet]. 2024–2026 [cit. 2026-12-17]. Dostupné z: https://claude.ai/
 
 ARCTIC. MX-4: Premium Performance Thermal Paste [online]. © 2026 [cit. 2026-12-17]. Dostupné z: https://www.arctic.de/en/MX-4/ACTCP00002B
 
@@ -58,7 +58,7 @@ GOOGLE. Gemini [online]. [4 Hydrogen]. 2024–2026 [cit. 2026-12-17]. Dostupné 
 
 INTEL CORPORATION. Intel® Core™ i5-11400F Processor (12M Cache, up to 4.40 GHz) - Product Specifications [online]. © 2021–2026 [cit. 2026-12-17]. Dostupné z: https://ark.intel.com/content/www/us/en/ark/products/212271/intel-core-i511400f-processor-12m-cache-up-to-4-40-ghz.html
 
-MAXON COMPUTER. Cinebench [software]. Verze [doplň verzi, např. 2024 nebo R23]. [cit. 2026-12-17]. Dostupné z: https://www.maxon.net/en/cinebench
+MAXON COMPUTER. Cinebench [software]. Verze [2026]. [cit. 2026-12-17]. Dostupné z: https://www.maxon.net/en/cinebench
 
 REALIX. HWiNFO [software]. Verze [doplň verzi, např. 8.0]. [cit. 2026-12-17]. Dostupné z: https://www.hwinfo.com/
 
